@@ -14,7 +14,7 @@ kinn list.
 
 , .. Will Graham
 
-, .. Soldier boy
+, .. Soldier boy.                                                     <img width="700" height="700" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/b860bd9fa83eafe67439c6c21dafdad707efee83/1f8d32e03958379a9ae129d4cb2a62eb.gif" />    
 
 , .. Dean
 
