@@ -1,3 +1,1 @@
-ᥒρυⲃᥱⲧ . !! ⲙᥱⲏя ⳅ𐔖ⲃ𐔤ⲧ ⲧ𐔖ⲏυ υ я ⳝы᥈ᥲ ⳝы ⲏᥱ ᥒρ𐔖ⲧυⲃ ⳅᥲⲃᥱᥴⲧυ ᥴᥱⳝᥱ ⲇρ𐔤ⳅᥱύ! ⲙⲏᥱ 15,ⲙᥱⲏьɯᥱ 13 ᥈ᥱⲧ ⲇρ𐔤ⳅᥱύ ⲏᥱ υպ𐔤. ⲿᥱ᥈ᥲⲧᥱ᥈ьⲏ𐔖,я ⲭ𐔖ɥ𐔤 ⲏᥲύⲧυ ᥴ𐔖ⲕ𐔖ᥴᥒ᥈ᥱᥱρ𐔖ⲃ ᥒ𐔖 𐔏ᥲⲏⲏυⳝᥲ᥈𐔤,υⲃⲕ.
-
 <img width="400" height="400" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/c7e3a7eda0495f8222d53d37ac673a5922119164/378c2fb400ac971d4024d8d5496b6983.gif" /><img width="460" height="350" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/b905142f9db9cbffa62f855eabde21d0512801d1/800a8081a2cb629cb787189eda3d4b0f%20(2).gif" /> t𐔖ᥒ𐔤 ღ
