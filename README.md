@@ -6,6 +6,6 @@
                                     
                                                                        
                                                                         
- <img width="2048" height="122" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/7c93edde42506a586a5c5b4db8ab487226fb4019/4775fd00a16d87eb2c206701b304ac86.jpg" />                                                                         𝘬𝘦𝘴𝘩𝘢  -𝘊𝘢𝘯𝘯𝘪𝘣𝘢𝘭
+ <img width="200" height="200" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/7c93edde42506a586a5c5b4db8ab487226fb4019/4775fd00a16d87eb2c206701b304ac86.jpg" /> 𝘬𝘦𝘴𝘩𝘢  -𝘊𝘢𝘯𝘯𝘪𝘣𝘢𝘭
                                                                   ─────────●─────────────────────────────
                                                                     ◄◄ ▐▐ ►►
