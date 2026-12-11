@@ -4,6 +4,6 @@
 <img width="1000" height="1000" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/eab7dc2271e27acd985ef49a32acf64254e23144/4062b14ea4dc23d37be89e6da1f71fc2.gif" />
 
                                     
-                                                                       𝘬𝘦𝘴𝘩𝘢  - 𝘊𝘢𝘯𝘯𝘪𝘣𝘢𝘭
-                                                               ─────────────●───────────────────────────────
+                                                                       𝘬𝘦𝘴𝘩𝘢  -𝘊𝘢𝘯𝘯𝘪𝘣𝘢𝘭
+                                                                  ─────────●─────────────────────────────
                                                                                  ◄◄ ▐▐ ►►
