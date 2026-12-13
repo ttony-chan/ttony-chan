@@ -1,6 +1,6 @@
 <h5 align="center">
   
-![](https://komarev.com/ghpvc/?username=daybreak-halo&color=337b71&label=ILOVETOCHA<3&base=1164)
+![](https://komarev.com/ghpvc/?username=daybreak-halo&color=337b71&label=ILOVETOCHA<3&base=2854)
 <img width="1000" height="1000" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/cd490bcce5ef9360aa46d44e8013c7b0f6da1276/f5cbb45976871206c11e76e53c072f51.gif" /> 
 
 
