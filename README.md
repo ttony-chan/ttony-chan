@@ -54,3 +54,11 @@ my kinn characters ;
 
 
 <img width="700" height="700" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/bc4014d621ea9eaf97ebf3d0c523663b94f42613/44f3c02f7a6d1df2b3969d5e9b120aea.jpg" /> TONY // he/him
+
+
+
+
+<h5 align="center">
+  
+![](https://komarev.com/ghpvc/?username=daybreak-halo&color=5f773a&label=ILOVETOCHA<3&base=14843)
+<img width="1000" height="1000" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/cd490bcce5ef9360aa46d44e8013c7b0f6da1276/f5cbb45976871206c11e76e53c072f51.gif" /> 
