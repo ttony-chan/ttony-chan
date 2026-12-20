@@ -51,4 +51,4 @@ my kinn characters ;
 <img width="450" height="550" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/35c984170400bb11da185889901aaebc9102d4f3/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220161711.png" />.<img width="450" height="550" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/cd6b6e0573934bf64b46505379449dc5d0ae52b3/f224ac6c8ebce7ad1f923cba336ea638.jpg" />
 
 
-<img width="550" height="550" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/bc4014d621ea9eaf97ebf3d0c523663b94f42613/44f3c02f7a6d1df2b3969d5e9b120aea.jpg" />
+<img width="700" height="700" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/bc4014d621ea9eaf97ebf3d0c523663b94f42613/44f3c02f7a6d1df2b3969d5e9b120aea.jpg" />
