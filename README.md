@@ -66,3 +66,5 @@ ________________________________________________________________________________
   
 ![](https://komarev.com/ghpvc/?username=daybreak-halo&color=5f773a&label=ILOVETOCHA<3&base=14843)
 <img width="1000" height="500" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/0abf285c953040e368c5f1ced5e6a43110a44240/c1929b509d7fd95d7140b186d290dd78.gif" /> 
+
+<img width="2000" height="2000" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/fe77c1b0871e086b05e9988e4f755ab72f506d09/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F646_20261018195850.png" />
