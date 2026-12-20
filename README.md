@@ -61,4 +61,4 @@ my kinn characters ;
 <h5 align="center">
   
 ![](https://komarev.com/ghpvc/?username=daybreak-halo&color=5f773a&label=ILOVETOCHA<3&base=14843)
-<img width="1000" height="500" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/b24b489af2405939ab363ba86515eb89109419c3/c53fff825b10ad4b04d52ee6b35ccf49.gif" /> 
+<img width="1000" height="500" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/0abf285c953040e368c5f1ced5e6a43110a44240/c1929b509d7fd95d7140b186d290dd78.gif" /> 
