@@ -54,6 +54,3 @@ my kinn characters ;
 
 
 <img width="700" height="700" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/bc4014d621ea9eaf97ebf3d0c523663b94f42613/44f3c02f7a6d1df2b3969d5e9b120aea.jpg" /> TONY // he/him
-
- 
- <img width="2048" height="122" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/1c6996860514783d4f4a2818e655b451c5b65542/5006dd83a4359e29d65a9b0ac9cc1e51.gif" />
