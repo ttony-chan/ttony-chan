@@ -1,3 +1,7 @@
+<h5 align="center">
+  
+![](https://komarev.com/ghpvc/?username=daybreak-halo&color=1e9fae&label=bf_soldier.boy&base=284)
+
 <img width="2000" height="2000" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/0d44a39c6bcb97703e11111415a324ae9e73ee13/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F738_20261220155004.png" >
 
 
