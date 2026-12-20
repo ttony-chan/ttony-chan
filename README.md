@@ -10,10 +10,12 @@ Hi!! My name is Tony and I wouldn't mind making friends.
 dni ; fall in love after two days of dating, aggressors, haters of yumeshipp. 
 
 
-I am a budding artist and occasionally write poetry.
+I am a budding artist and occasionally write poetry. 
 
 
-My fandoms: supernatural, hannibal, harry potter, doki doki literature club,rick and morty, south park, the boys.<img width="450" height="450" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/9b8aa105c7de8b5c86699cb63f3a95fb6d00b5dd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220161711.png" />
+
+My fandoms: supernatural, hannibal, harry potter, doki doki literature club,rick and morty, south park, the boys.<img width="450" height="450"
+
 
 
 my kinn characters ;
