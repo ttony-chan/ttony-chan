@@ -2,18 +2,48 @@
 
 
 Hi!! My name is Tony and I wouldn't mind making friends.
+
+
 15 y.o I'm looking for friends at least 14 years old.
+
+
 dni ; fall in love after two days of dating, aggressors, haters of yumeshipp. 
+
+
 I am a budding artist and occasionally write poetry.
+
+
 My fandoms: supernatural, hannibal, harry potter, doki doki literature club,rick and morty, south park, the boys.
+
+
 my kinn characters ;
+
+
 1.Crowley
+
+
 2.Lucifer
+
+
 3.Cartman
+
+
 4.soldier boy
+
+
 5.Will Graham
+
+
 6.In Ho
+
+
 7.Dean
+
+
 8.Yuri
+
+
 9.Summer
+
+
 10.Sam , . . .
