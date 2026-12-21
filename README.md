@@ -80,17 +80,53 @@ ________________________________________________________________________________
   <details>
 <summary><img src="tumblr_16f4f462be972a605d8ba5bf47e0a70a_45407b1e_75.webp" width="30" height="30" align="center">dni<img src="tumblr_c4aa1f966e50e829b9e5d0175d6a61b9_6a8450a7_75.webp" width="30" height="30" align="center"></summary>
 
-`DO NOT INTERACY ME IF :`
-* [BASIC](https://dni-criteria.carrd.co/), ≤14 лет, те кто не слышит первых двух предупреждений, зануды\душнилы\"нормисы", "фанатики" игр хойо, полиамория, любовь к *сомнительным* пейрингам и шутки про них
-* исключения бывают но **маловероятны**, если только это не было моей инициативой изначально 
 
-</details>
-<img src="https://komarev.com/ghpvc/?username=Asterionrio&style=for-the-badge&color=8b0000&label=travelers_visited" alt="Profile Views"/>
 
- `по-человеческим меркам мне 18 лет, если я не ошибся в расчетах..`
- 
-` c+h только для друзей и друзей друзей`
+Hi!! My name is Tony and I wouldn't mind making friends.
 
-` entj , phlegmatic-choleric , so/sp 1w2 (135) , lawful-evil , vlfe, LIE`
+
+15 y.o I'm looking for friends at least 14 years old.
+
+
+dni ; fall in love after two days of dating, aggressors, haters of yumeshipp. 
+
+
+I am a budding artist and occasionally write poetry. 
+
+
+          My fandoms: supernatural, hannibal, harry potter, doki doki literature club,rick and morty, south park, the boys.
+
+my kinn characters ;
+
+
+1.Crowley
+
+
+2.Lucifer
+
+
+3.Cartman
+
+
+4.soldier boy
+
+
+5.Will Graham
+
+
+6.In Ho
+
+
+7.Dean
+
+
+8.Yuri
+
+
+9.Summer
+
+
+10.Sam , . . .
+
   <br clear="left"/>
 
