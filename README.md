@@ -77,7 +77,7 @@ ________________________________________________________________________________
 </td>
 <td width="70%" valign="middle">
 <details id="koens-entry-1">
-<summary style="cursor: pointer;"><a href="#koens-entry-1"><img src="https://i.ibb.co/YV4pyzV/A2-CC170-E-E0-E4-4584-95-C5-D49028-F86-AA9.jpg" width="100%"></a></summary>
+<summary style="cursor: pointer;"><a href="#koens-entry-1"><img src=пр я тони</summary>
 <br>
 <div align="left">
 𝙷𝚘𝚝 𝚖𝚎𝚜𝚜&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;𝚜𝚙/𝚜𝚡 𝟻𝚠𝟺<br>
