@@ -70,6 +70,7 @@ ________________________________________________________________________________
 
          soldashim canon , !!
 ____________________________________________________________________________________________________
+<p align="center">
   <img src="woof.png" width=100% />
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+SC&size=40&duration=1&pause=800&color=901212&center=true&vCenter=true&width=435&lines=sup;sup+%3Ap" alt="Typing SVG" /></a>
       <hr>
@@ -86,3 +87,20 @@ ________________________________________________________________________________
 <img src="two.png" width="25%" align="right" "/>
 </p>
 <br> <br> <br>
+<p align="center">
+  <a href="https://open.spotify.com/playlist/0OaoNqeMXA7NjkOIIsHYhi?si=1917670fc29d41d7" target="_blank">
+    <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=spotify&logoColor=white" width=75 >
+    </a>
+  <a href="https://discordapp.com/users/kloyma" target="_blank">
+    <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=discord&logoColor=white" width=60 >
+    </a>
+  <a href="https://t.me/kloyma_info" target="_blank">
+    <img src="https://img.shields.io/badge/-241517?style=style=for-the-badge&logo=telegram&logoColor=white" width=75 >
+    </a>
+  <a href="https://vk.com/kloymas" target="_blank">
+    <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=vk&logoColor=white" width=60 >
+     </a>
+      <a href="https://www.roblox.com/users/1717678851/profile" target="_blank">
+    <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=roblox&logoColor=white" width=75 >
+    </p>
+      <hr>
