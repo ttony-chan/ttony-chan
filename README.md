@@ -74,7 +74,7 @@ ________________________________________________________________________________
 <div id="header" align="center">
 
 ---
-<img align="left" width="200" src="Без названия143_20260825051420.png"> <a href="https://github.com/kittinan/spotify-github-profile"> <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z3giwhwxicvme7lblmd4m2uedq&cover_image=true&theme=novatorem&show_offline=true&background_color=643483&interchange=true&profanity=false&hide_remaster=false&bar_color=b782d3"> 
+<img align="left" width="200" src="https://github.com/ttony-chan/ttony-chan/blob/823800150ccff3866c298de976b1c79bdec117cd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220152331.png"> 
   </a>
   welcome home, dear.
   <details>
