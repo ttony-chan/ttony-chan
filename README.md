@@ -74,7 +74,7 @@ ________________________________________________________________________________
 <div id="header" align="center">
 
 ---
-<img align="left" width="200" src="https://github.com/ttony-chan/ttony-chan/blob/823800150ccff3866c298de976b1c79bdec117cd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220152331.png"> 
+<img align="left" width="400" src="https://github.com/ttony-chan/ttony-chan/blob/823800150ccff3866c298de976b1c79bdec117cd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220152331.png"> 
   </a>
   welcome home, dear.
   <details>
