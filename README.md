@@ -83,3 +83,8 @@ ________________________________________________________________________________
 <p align="right"> 𝗂'𝗆 𝗇𝗈𝗍 𝖺𝗀𝖺𝗂𝗇𝗌𝗍 𝖼𝗈𝗆𝗆𝗎𝗇𝗂𝖼𝖺𝗍𝗂𝗈𝗇 𝖺𝗇𝖽 𝗆𝖺𝗄𝗂𝗇𝗀 𝗇𝖾𝗐 𝖺𝖼𝗊𝗎𝖺𝗂𝗇𝗍𝖺𝗇𝖼𝖾𝗌, 𝗂𝖿 𝗒𝗈𝗎’𝗋𝖾 𝖺𝖿𝗋𝖺𝗂𝖽 𝗍𝗈 𝗐𝗋𝗂𝗍𝖾 𝗍𝗈 𝗆𝖾, 𝖽𝗈𝗇’𝗍 𝖻𝖾. </p>
 <img src="two.png" width="25%" align="right" "/>
 </p>
+<br> <br> <br>
+<p align="center">
+  <a href="https://open.spotify.com/playlist/0OaoNqeMXA7NjkOIIsHYhi?si=1917670fc29d41d7" target="_blank">
+    <img src="https://img.shields.io/badge/-331717?style=style=for-the-badge&logo=spotify&logoColor=white" width=75 >
+    </a>
