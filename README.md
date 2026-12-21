@@ -69,3 +69,19 @@ ________________________________________________________________________________
 
 
          soldashim canon , !!
+_____________________________________________________________________________________________________
+<table width="100%">
+<tr>
+<td width="30%" valign="middle" align="center">
+<img src="https://i.pinimg.com/736x/3f/f9/80/3ff98016b66b3a17e1b782960d3478a1.jpg#koens" width="100%" alt="koens_asset">
+</td>
+<td width="70%" valign="middle">
+<details id="koens-entry-1">
+<summary style="cursor: pointer;"><a href="#koens-entry-1"><img src="https://i.ibb.co/YV4pyzV/A2-CC170-E-E0-E4-4584-95-C5-D49028-F86-AA9.jpg" width="100%"></a></summary>
+<br>
+<div align="left">
+𝙷𝚘𝚝 𝚖𝚎𝚜𝚜&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;𝚜𝚙/𝚜𝚡 𝟻𝚠𝟺<br>
+𝚂𝚌𝚞𝚖𝚋𝚊𝚐&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;𝟻𝟺𝟾/𝙻𝚅𝙴𝙵<br>
+𝙼𝚊𝚜𝚔𝚎𝚛&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;𝚃𝚒-𝚂𝚎-𝙽𝚒<br><br>
+𝐻𝑜𝓉&𝒞𝑜𝓁𝒹, 𝓊𝓃𝓅𝓇𝑒𝒹𝒾𝒸𝓉𝒶𝒷𝓁𝑒<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;𝙲𝚑𝚘𝚕𝚎𝚛𝚒𝚌 ♱ 𝚡𝙽𝚃𝙿
