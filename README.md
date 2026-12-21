@@ -76,57 +76,36 @@ ________________________________________________________________________________
 ---
 <img align="left" width="400" src="https://github.com/ttony-chan/ttony-chan/blob/823800150ccff3866c298de976b1c79bdec117cd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220152331.png"> 
   </a>
-  welcome home, dear.
-  <details>
-<summary><img src="tumblr_16f4f462be972a605d8ba5bf47e0a70a_45407b1e_75.webp" width="30" height="30" align="center">dni<img src="tumblr_c4aa1f966e50e829b9e5d0175d6a61b9_6a8450a7_75.webp" width="30" height="30" align="center"></summary>
-
-
 
 Hi!! My name is Tony and I wouldn't mind making friends.
 
-
 15 y.o I'm looking for friends at least 14 years old.
-
 
 dni ; fall in love after two days of dating, aggressors, haters of yumeshipp. 
 
-
 I am a budding artist and occasionally write poetry. 
 
-
           My fandoms: supernatural, hannibal, harry potter, doki doki literature club,rick and morty, south park, the boys.
-
 my kinn characters ;
-
 
 1.Crowley
 
-
 2.Lucifer
-
 
 3.Cartman
 
-
 4.soldier boy
-
 
 5.Will Graham
 
-
 6.In Ho
-
 
 7.Dean
 
-
 8.Yuri
-
 
 9.Summer
 
-
 10.Sam , . . .
-
   <br clear="left"/>
 
