@@ -70,3 +70,27 @@ ________________________________________________________________________________
 
          soldashim canon , !!
 _____________________________________________________________________________________________________
+</div> 
+<div id="header" align="center">
+
+---
+<img align="left" width="200" src="Без названия143_20260825051420.png"> <a href="https://github.com/kittinan/spotify-github-profile"> <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31z3giwhwxicvme7lblmd4m2uedq&cover_image=true&theme=novatorem&show_offline=true&background_color=643483&interchange=true&profanity=false&hide_remaster=false&bar_color=b782d3"> 
+  </a>
+  welcome home, dear.
+  <details>
+<summary><img src="tumblr_16f4f462be972a605d8ba5bf47e0a70a_45407b1e_75.webp" width="30" height="30" align="center">dni<img src="tumblr_c4aa1f966e50e829b9e5d0175d6a61b9_6a8450a7_75.webp" width="30" height="30" align="center"></summary>
+
+`DO NOT INTERACY ME IF :`
+* [BASIC](https://dni-criteria.carrd.co/), ≤14 лет, те кто не слышит первых двух предупреждений, зануды\душнилы\"нормисы", "фанатики" игр хойо, полиамория, любовь к *сомнительным* пейрингам и шутки про них
+* исключения бывают но **маловероятны**, если только это не было моей инициативой изначально 
+
+</details>
+<img src="https://komarev.com/ghpvc/?username=Asterionrio&style=for-the-badge&color=8b0000&label=travelers_visited" alt="Profile Views"/>
+
+ `по-человеческим меркам мне 18 лет, если я не ошибся в расчетах..`
+ 
+` c+h только для друзей и друзей друзей`
+
+` entj , phlegmatic-choleric , so/sp 1w2 (135) , lawful-evil , vlfe, LIE`
+  <br clear="left"/>
+
