@@ -9,7 +9,7 @@
 <img align="left" width="400" src="https://github.com/ttony-chan/ttony-chan/blob/823800150ccff3866c298de976b1c79bdec117cd/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F735_20261220152331.png"> 
   </a>
 
-Hi!! My name is Tony and I wouldn't mind making friends.
+Hi!! My name is Lesha and I wouldn't mind making friends.
 
 15 y.o I'm looking for friends at least 14 years old.
 
