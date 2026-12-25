@@ -65,5 +65,5 @@ ________________________________________________________________________________
 ![](https://komarev.com/ghpvc/?username=daybreak-halo&color=5f773a&label=ILOVETOCHA<3&base=14843)
 <img width="1000" height="500" alt="tumblr_ba4aa09f68de7639d143746268651e18_be8853f0_2048" src="https://github.com/ttony-chan/ttony-chan/blob/0abf285c953040e368c5f1ced5e6a43110a44240/c1929b509d7fd95d7140b186d290dd78.gif" /> 
 
-
+_______
          soldashim canon , !!
