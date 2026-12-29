@@ -45,13 +45,14 @@ my kinn characters ;
 ___________________________________________________________________________________________________
 
 If you still want to be friends with me:
+
 DNI : overly aggressive individuals; people who enjoy pestering others for fun; those who copy others' skins; people who are significantly older or younger than me, ill-mannered individuals, those who try to "overshadow" or outdo others; conflict-prone people, those who constantly intrude when I or my friends are AFK; people who are in conflicts with my friends, those who claim others' creative work as their own; and people who rarely log into the game.
 dans of wincest, destiel, samifer, drowley, or casifer—please, never speak to me. if you spread hate toward yumeshippers or self-shippers (i am a yumeshipper myself), stay away. Whiners and overly problematic people—we are not a good match.
 
 ____________________________________________________________________________________________________
 
 
-Anyone is welcome to sit with me — i wouldn’t mind at all! :) feel free to join me any day, i’m always there on fridays, though i’m often afk.
+anyone is welcome to sit with me — i wouldn’t mind at all! :) feel free to join me any day, i’m always there on fridays, though i’m often afk.
 
 _________________________________________________________________________________________________
 
