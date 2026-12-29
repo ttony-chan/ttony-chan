@@ -46,7 +46,7 @@ ________________________________________________________________________________
 
 If you still want to be friends with me:
 
-DNI : overly aggressive individuals; people who enjoy pestering others for fun; those who copy others' skins; people who are significantly older or younger than me, ill-mannered individuals, those who try to "overshadow" or outdo others; conflict-prone people, those who constantly intrude when I or my friends are AFK; people who are in conflicts with my friends, those who claim others' creative work as their own; and people who rarely log into the game.
+DNI : overly aggressive individuals; people who enjoy pestering others for fun; those who copy others' skins; people who are significantly older or younger than me, ill-mannered individuals, those who try to "overshadow" or outdo others; conflict-prone people, those who constantly intrude when i or my friends are afk; people who are in conflicts with my friends, those who claim others' creative work as their own; and people who rarely log into the game.
 dans of wincest, destiel, samifer, drowley, or casifer—please, never speak to me. if you spread hate toward yumeshippers or self-shippers (i am a yumeshipper myself), stay away. Whiners and overly problematic people—we are not a good match.
 
 ____________________________________________________________________________________________________
