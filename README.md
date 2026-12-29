@@ -44,18 +44,18 @@ my kinn characters ;
 
 ___________________________________________________________________________________________________
 
-если вы все же хотите со мной подружиться ;
-DNI ; Слишком агрессивные личности, люди,которые любят доебываться до других ради забавы, копируют чужие скины, слишком взрослые // маленькие личности, невоспитанные люди, перекрываете чужих вам людей, конфликтные личности, постоянно лезут если я // мои друзья афк, варги моих друзей, выдаете чужое творчество за свое,люди,которые заходят редко в пт.
-Фанаты винцеста // дастиэлей // сэмиферов // дроули // касиферы,прошу,не разговаривайте со мной никогда. Хейт в сторону юмешипперов // селфшипперов (я сам являюсь юимешиппером). Нытики, слишком проблематичные люди,мне с вами не по пути.
+If you still want to be friends with me:
+DNI : overly aggressive individuals; people who enjoy pestering others for fun; those who copy others' skins; people who are significantly older or younger than me, ill-mannered individuals, those who try to "overshadow" or outdo others; conflict-prone people, those who constantly intrude when I or my friends are AFK; people who are in conflicts with my friends, those who claim others' creative work as their own; and people who rarely log into the game.
+dans of wincest, destiel, samifer, drowley, or casifer—please, never speak to me. if you spread hate toward yumeshippers or self-shippers (i am a yumeshipper myself), stay away. Whiners and overly problematic people—we are not a good match.
 
 ____________________________________________________________________________________________________
 
 
-подсаживаться могут все, я был бы не против :) сидите со мной хоть каждый день,я всегда в пт,но часто афк. 
+Anyone is welcome to sit with me — i wouldn’t mind at all! :) feel free to join me any day, i’m always there on fridays, though i’m often afk.
 
 _________________________________________________________________________________________________
 
-если вы хотите познакомиться - пишите мне в лс. Но прошу вас,если я не отвею не спамьте мне.
+if you’d like to get to know each other, send me a private message. however, please don’t spam me if i don’t reply.
 
 _________________________________________________________________________________________________
 
